@@ -8,6 +8,11 @@
 
 <br/>
 
+### 🌐 Socials & Portfolio:
+[![Portfolio](https://img.shields.io/badge/Portfolio-abhishekchoudhary.xyz-F5C518?style=for-the-badge&logo=vercel&logoColor=black)](https://abhishekchoudhary.xyz) &nbsp;&nbsp; [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-choudhary-431a29366/) &nbsp;&nbsp; [![X](https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/Abhii_shekk0001) &nbsp;&nbsp; [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:choudharyabhishek242004@gmail.com)
+
+<br/>
+
 ### 💻 Tech Stack:
 
 **Languages:**  
@@ -24,6 +29,3 @@
 
 **DSA:**  
 ![DSA](https://img.shields.io/badge/100%2B_Questions_Solved-C%2B%2B-%2300599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-
-### 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-choudhary-431a29366/) &nbsp;&nbsp;&nbsp;&nbsp; [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Abhii_shekk0001) &nbsp;&nbsp;&nbsp;&nbsp; [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:choudharyabhishek242004@gmail.com)
